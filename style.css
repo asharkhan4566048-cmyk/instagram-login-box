@@ -1,0 +1,50 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    background-color: #FFFFFF;
+}
+#div-1{
+    width: 350px;
+    height: 410px;
+    border: 1px solid rgb(197, 190, 190);
+    background-color: #FFFFFF;
+    color: #fafafa;
+    line-height: 6px;
+}
+#div-1 input{
+    width: 270px;
+    height: 40px;
+}
+#div-1 button{
+    margin-top: 14px;
+    width: 270px ;
+    height: 35px ;
+    background-color: #828CFF;
+    border: none;
+    border-radius: 10px;
+}
+#fp{
+    text-decoration: none;
+     color: black;
+}
+#fp:hover{
+    text-decoration: underline;
+}
+#img {
+    margin-top: 20px;
+
+}
+#div-2{
+    border:  1px solid rgb(197, 190, 190) ;
+    width: 350px;
+    height: 65px;
+    margin: 10px;
+    padding: 20px;
+}
+#p1{
+    display: inline;
+    text-decoration: none;
+}
